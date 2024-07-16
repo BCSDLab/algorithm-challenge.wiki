@@ -1,1 +1,2 @@
-Welcome to the algorithm-challenge wiki!
+- [운영 규칙](https://github.com/BCSDLab/algorithm-challenge/wiki/%EC%9A%B4%EC%98%81-%EA%B7%9C%EC%B9%99)
+- [제출 컨벤션](https://github.com/BCSDLab/algorithm-challenge/wiki/%EC%A0%9C%EC%B6%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
